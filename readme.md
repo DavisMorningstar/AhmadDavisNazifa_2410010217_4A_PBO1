@@ -54,4 +54,4 @@ kegagalan melalui mekanisme exception handling.
 
 ## Link Video Penjelasan
 
-[ISI LINK YOUTUBE DI SINI]
+https://youtu.be/dOwfAOa70Fk
